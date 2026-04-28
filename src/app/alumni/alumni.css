@@ -1,0 +1,52 @@
+/* Alumni page CSS */
+
+.al-page-hero {
+  background: linear-gradient(135deg, #922b21 0%, #5b1a11 50%, #1a3a6b 100%);
+  padding: 72px 0 90px; text-align: center; position: relative; overflow: hidden; color: #fff;
+}
+.al-hero-tag { display: inline-block; background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.3); color: #fff; font-size: 11px; font-weight: 800; letter-spacing: 2.5px; text-transform: uppercase; padding: 6px 22px; border-radius: 20px; margin-bottom: 18px; }
+.al-page-hero h1 { font-family: var(--font-playfair), 'Playfair Display', serif; font-size: clamp(32px,5vw,58px); font-weight: 900; line-height: 1.1; margin-bottom: 14px; }
+.al-page-hero h1 span { color: #f9ca24; }
+.al-page-hero p { font-size: 17px; color: rgba(255,255,255,0.85); max-width: 560px; margin: 0 auto 36px; line-height: 1.7; }
+.al-hero-stats { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+.al-hstat { background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 14px 22px; min-width: 130px; }
+.al-hstat-num { font-family: var(--font-baloo), 'Baloo 2', cursive; font-size: 32px; font-weight: 800; color: #f9ca24; line-height: 1; }
+.al-hstat-lbl { font-size: 11px; font-weight: 600; opacity: 0.82; margin-top: 4px; }
+
+/* SEARCH */
+.al-search-bar { background: #fff; padding: 20px 0; border-bottom: 1px solid #f0f0f0; position: sticky; top: 82px; z-index: 90; box-shadow: 0 4px 16px rgba(0,0,0,.05); }
+.al-search-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px; }
+.al-search-box { display: flex; align-items: center; gap: 10px; background: #f7f7f7; border-radius: 50px; padding: 10px 20px; border: 2px solid transparent; transition: all 0.3s; flex: 0 1 400px; min-width: 200px; }
+.al-search-box:focus-within { border-color: #c0392b; background: #fff; }
+.al-search-box i { color: #777; font-size: 14px; }
+.al-search-box input { border: none; background: transparent; outline: none; font-family: var(--font-mulish), 'Mulish', sans-serif; font-size: 14px; width: 100%; color: #2c2c2c; }
+.al-count-badge { background: #fff0f0; color: #c0392b; border: 1px solid #ffd5d5; font-size: 13px; font-weight: 700; padding: 5px 14px; border-radius: 20px; }
+
+/* MAIN */
+.al-main { padding: 56px 0; }
+.al-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+.al-card { background: #fff; border-radius: 22px; overflow: hidden; box-shadow: 0 8px 40px rgba(0,0,0,.08); transition: all .35s; animation: alFadeUp .5s both; }
+.al-card:hover { transform: translateY(-8px); box-shadow: 0 22px 60px rgba(0,0,0,.12); }
+.al-card-bar { height: 5px; background: linear-gradient(to right, #f39c12, #c0392b); }
+.al-card-inner { padding: 26px 20px 22px; text-align: center; }
+.al-photo-wrap { position: relative; width: 90px; height: 90px; margin: 0 auto 14px; }
+.al-photo { width: 90px; height: 90px; border-radius: 50%; border: 3px solid #f9ca24; background: linear-gradient(135deg, #f5f5f5, #e8e8e8); display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.al-photo img { width: 100%; height: 100%; object-fit: cover; }
+.al-photo i { font-size: 36px; color: #c8c8c8; }
+.al-name { font-weight: 800; font-size: 15px; margin-bottom: 4px; }
+.al-role { font-size: 13px; color: #c0392b; font-weight: 700; margin-bottom: 4px; }
+.al-org { font-size: 13px; color: #666; font-weight: 600; margin-bottom: 4px; }
+.al-batch { font-size: 12px; color: #bbb; font-weight: 600; margin-bottom: 8px; }
+.al-location { font-size: 12px; color: #999; margin-bottom: 8px; }
+.al-location i { margin-right: 4px; color: #c0392b; }
+.al-quote { font-size: 12px; color: #777; font-style: italic; padding: 10px 12px; background: #fdf8f5; border-left: 3px solid #f39c12; border-radius: 0 8px 8px 0; text-align: left; line-height: 1.5; }
+
+.al-empty { text-align: center; padding: 60px 20px; color: #bbb; }
+.al-empty i { font-size: 56px; margin-bottom: 14px; display: block; }
+.al-empty p { font-size: 16px; font-weight: 600; }
+
+@media(max-width:1100px) { .al-grid { grid-template-columns: repeat(3,1fr); } }
+@media(max-width:780px) { .al-grid { grid-template-columns: repeat(2,1fr); } }
+@media(max-width:480px) { .al-grid { grid-template-columns: 1fr; } }
+
+@keyframes alFadeUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }

@@ -1,0 +1,54 @@
+
+> nextjs-app@0.1.0 lint
+> eslint
+
+
+/Users/_iayushsharma_/SSIC/nextjs-app/public/Alumini/alumni.js
+  129:10  warning  'filterAlumni' is defined but never used       @typescript-eslint/no-unused-vars
+  135:10  warning  'searchAlumni' is defined but never used       @typescript-eslint/no-unused-vars
+  148:10  warning  'openEditModal' is defined but never used      @typescript-eslint/no-unused-vars
+  173:10  warning  'openDeleteModal' is defined but never used    @typescript-eslint/no-unused-vars
+  193:10  warning  'handlePhotoUpload' is defined but never used  @typescript-eslint/no-unused-vars
+  203:10  warning  'quickUploadPhoto' is defined but never used   @typescript-eslint/no-unused-vars
+  223:10  warning  'saveAlumni' is defined but never used         @typescript-eslint/no-unused-vars
+  255:10  warning  'confirmDelete' is defined but never used      @typescript-eslint/no-unused-vars
+  265:83  warning  'e' is defined but never used                  @typescript-eslint/no-unused-vars
+
+/Users/_iayushsharma_/SSIC/nextjs-app/src/app/about/page.tsx
+  116:15  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  216:19  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  314:19  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  538:17  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  563:17  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+/Users/_iayushsharma_/SSIC/nextjs-app/src/app/blog/BlogClient.tsx
+   94:24  warning  Unused eslint-disable directive (no problems were reported from '@next/next/no-img-element')
+   96:25  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  140:28  warning  Unused eslint-disable directive (no problems were reported from '@next/next/no-img-element')
+  142:29  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+/Users/_iayushsharma_/SSIC/nextjs-app/src/app/blog/[slug]/page.tsx
+  209:22  warning  Unused eslint-disable directive (no problems were reported from '@next/next/no-img-element')
+  211:23  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+/Users/_iayushsharma_/SSIC/nextjs-app/src/app/gallery/GalleryClient.tsx
+  65:6  warning  React Hook useEffect has missing dependencies: 'lbNext' and 'lbPrev'. Either include them or remove the dependency array  react-hooks/exhaustive-deps
+
+/Users/_iayushsharma_/SSIC/nextjs-app/src/app/page.tsx
+   55:15  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  167:15  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  176:15  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  209:19  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+/Users/_iayushsharma_/SSIC/nextjs-app/src/components/Footer.tsx
+  9:13  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+/Users/_iayushsharma_/SSIC/nextjs-app/src/components/Header.tsx
+  49:11  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+/Users/_iayushsharma_/SSIC/nextjs-app/src/components/home/HomeLightbox.tsx
+  74:7  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+✖ 28 problems (0 errors, 28 warnings)
+  0 errors and 3 warnings potentially fixable with the `--fix` option.
+
